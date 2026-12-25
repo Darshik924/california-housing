@@ -1,6 +1,6 @@
-# End to End Machine Learning Project - California Housing Prices
+# ML Project - California Housing Prices
 
-An end-to-end regression project that predicts the **median house value** of California districts from 1990 census data, built with Scikit-Learn. It follows the classic workflow from _Hands-On Machine Learning with Scikit-Learn, Keras and TensorFlow_ (Aurélien Géron, chapter 2).
+An simple regression learning project that predicts the **median house value** of California districts from 1990 census data, built with Scikit-Learn. This follows the classic workflow from _Hands-On Machine Learning with Scikit-Learn, Keras and TensorFlow_ (Aurélien Géron, chapter 2).
 
 The model's predictions are meant to feed a downstream system that decides whether a district is worth investing in, so the goal is to make them as accurate as possible.
 
